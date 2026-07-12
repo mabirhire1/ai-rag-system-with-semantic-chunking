@@ -1,0 +1,6 @@
+.env
+__pycache__/
+RAG_DATA_DIR/
+data/
+venv/
+.venv/
